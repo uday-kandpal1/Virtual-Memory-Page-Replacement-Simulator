@@ -61,6 +61,61 @@ PageReplacementSimulator/
 ```
 pip install -r requirements.txt
 ```
+## Running on Ubuntu / Linux
+
+These steps were written for Ubuntu 22.04 and later. They work in a normal Ubuntu terminal and in Ubuntu on Windows (WSL).
+
+### 1. Install Python and the virtual environment tools
+
+```bash
+sudo apt update
+sudo apt install python3 python3-venv python3-pip
+```
+
+### 2. Go to the project folder
+
+```bash
+cd ~/PageReplacementSimulator
+ls
+```
+
+`ls` should list `app.py`, `algorithms.py`, `metrics.py`, `visualization.py` and `requirements.txt`. If it doesn't, you are in the wrong folder.
+
+### 3. Create a virtual environment and install the dependencies
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+A virtual environment is needed because recent Ubuntu versions block a plain `pip install` with an "externally-managed-environment" error. When it is active, `(venv)` appears at the start of the terminal prompt.
+
+### 4. Start the dashboard
+
+```bash
+streamlit run app.py
+```
+
+Open `http://localhost:8501` in your browser if it does not open automatically.
+
+### Next time
+
+You only need to repeat the last two steps:
+
+```bash
+cd ~/PageReplacementSimulator
+source venv/bin/activate
+streamlit run app.py
+```
+
+Type `deactivate` to leave the virtual environment.
+
+### Ubuntu notes
+
+- If the folder name contains a space, put it in quotes: `cd "paging app"`.
+- In WSL, Windows files are under `/mnt/c/`, for example `cd "/mnt/c/Users/yourname/Desktop/paging app"`.
+- On a remote server, use `streamlit run app.py --server.headless true`, then open `http://<server-ip>:8501`. Port 8501 may need to be opened in the firewall.
 
 ## Running the dashboard
 
