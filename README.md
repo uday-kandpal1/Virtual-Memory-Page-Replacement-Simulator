@@ -22,9 +22,10 @@ Built with Python and Streamlit.
 <!-- Add your own screenshots to a "screenshots" folder and keep these names, or change the paths. -->
 
 | Simulation tab | 
-|---|---|
+|---|
 | !<img width="1897" height="886" alt="image" src="https://github.com/user-attachments/assets/89954040-020d-42be-8d28-4c14ca2e4ba1" />
 | Compare algorithms tab |
+|---|
  | !<img width="1875" height="752" alt="image" src="https://github.com/user-attachments/assets/1b684cbf-07cf-4ead-b860-7902129db7bd" />
  |
 
