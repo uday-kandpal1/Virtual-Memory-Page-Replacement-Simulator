@@ -23,11 +23,14 @@ Built with Python and Streamlit.
 
 | Simulation tab | Compare algorithms tab |
 |---|---|
-| ![Simulation tab](screenshots/simulation.png) | ![Compare tab](screenshots/compare.png) |
+| !<img width="1897" height="886" alt="image" src="https://github.com/user-attachments/assets/89954040-020d-42be-8d28-4c14ca2e4ba1" />
+ | !<img width="1875" height="752" alt="image" src="https://github.com/user-attachments/assets/1b684cbf-07cf-4ead-b860-7902129db7bd" />
+ |
 
 | Belady's anomaly and thrashing tab |
 |---|
-| ![Belady and thrashing tab](screenshots/belady.png) |
+| <img width="1891" height="865" alt="image" src="https://github.com/user-attachments/assets/dc96ba41-2581-473f-ba30-73e0f00b3111" />
+ |
 
 ## Project structure
 
