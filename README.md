@@ -3,6 +3,7 @@
 An interactive dashboard that simulates and compares the **FIFO**, **LRU** and **Optimal** page replacement algorithms. Enter a reference string and a number of frames, and see exactly what happens in memory at every step, how many page faults each algorithm causes, and how the results change as you add frames. It also demonstrates **Belady's anomaly** and **thrashing** using your own input.
 
 Built with Python and Streamlit.
+Link: https://virtual-memory-page-replacement-simulator-bxakwvcul5fvrqfstgcm.streamlit.app/
 
 ## Features
 
